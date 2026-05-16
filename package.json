@@ -1,0 +1,22 @@
+{
+  "name": "eshop-deals",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "eshop-deals": "./dist/index.js"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [],
+  "author": "Joao Lucas Rodrigues",
+  "license": "MIT",
+  "description": "Nintendo eshop CLI for checking promotions",
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "tsx": "^4.22.0",
+    "typescript": "^6.0.3"
+  }
+}
